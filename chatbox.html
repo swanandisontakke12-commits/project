@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="chatbox.css">
+
+</head>
+<body>
+
+<!-- Character Launcher -->
+<div class="chat-launcher" onclick="openChat()">
+  <img src="image.jpg" alt="Character" class="character-img">
+  <div class="speech-bubble">Click here to chat</div>
+</div>
+
+<div id="characterSelect" class="character-select">
+  <img src="baymax.jpg" onclick="selectCharacter('baymax')" />
+  <img src="anya.jpg" onclick="selectCharacter('anya')" />
+  <img src="toothless.jpg" onclick="selectCharacter('toothless')" />
+  <img src="jerry.jpg" onclick="selectCharacter('jerry')" />
+</div>
+
+
+<!-- Chatbox (hidden initially) -->
+<div class="chat-container hidden" id="chatBox">
+  <div class="chat-header">
+    <img src="doctor.png" alt="Doctor">
+    <div>
+      <h3>Dr. Aarya</h3>
+      <p>Mental Health Guide</p>
+    </div>
+  </div>
+
+  <div class="chat-messages" id="chatMessages"></div>
+
+  <div class="chat-input">
+    <input type="text" id="userInput" placeholder="Type how you feel..." />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<script src="chatbox.js"></script>
+</body>
+
+</html>

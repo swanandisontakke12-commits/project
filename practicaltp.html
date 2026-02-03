@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhysioCare</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(226, 255, 226);
+  color: #333;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+}
+
+/* TOP BAR */
+.top-bar {
+  background: #0e3b31;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.top-bar i { 
+    margin-right: 5px; 
+}
+
+.top-bar a{
+    color: white;
+    text-decoration: none;
+}
+
+.top-bar a:hover{
+    text-decoration: underline;
+}
+
+.horizontal_line {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.884);
+}
+
+/* HEADER */
+header {
+  background-color: #0e3b31;
+  color: white;
+  padding: 20px 60px; 
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+header img {
+  width: 80px;
+  height: auto;
+  top: 50%;
+
+}
+
+.header-text {
+  font-family: Italianno;
+  font-size: 20px;
+  align-items: center;
+}
+
+.ai{
+  font-size: 60px;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #205613;
+  text-align: center;
+  margin: 20px 0;
+  background-color: white;
+}
+
+/* NAVIGATION */
+nav {
+  background-color: rgb(225, 255, 224); 
+  display: flex; 
+  justify-content: center; 
+  padding: 10px 0; 
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: black; 
+  text-decoration: none; 
+  margin: 0 20px; 
+  font-weight: 500;
+}
+
+nav a:hover { text-decoration: underline; }
+
+.highlight {
+  background-color: rgb(214, 6, 6);
+  width: 100%;
+  height: 32px;
+  color: antiquewhite;
+  display: block;
+  text-align: center;
+  line-height: 28px;
+}
+
+/* OVERLAY */
+.overlay {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 30px 15px;
+  background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("https://inamdarhospital.com/wp-content/uploads/2024/05/Physiotherapy-1.png")
+    center/cover no-repeat;
+}
+
+.overlay h1 {
+  text-align: center;
+  font-size: 32px;
+  max-width: 600px;
+  line-height: 1.3;
+  margin-bottom: 25px;
+}
+
+
+/* INFO BAR */
+.info-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+  background: white;
+  color: #0e3b31;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+
+.info-bar a{
+    color: rgba(88, 87, 87, 0.755);
+    text-decoration: none;
+}
+
+.info-bar a:hover{
+    text-decoration: underline;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 180px;
+}
+
+.icon {
+  background: #a8ffae;
+  color: #176103;      
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+}
+
+.feature-icon{
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  font-size: 28px;
+  border-radius: 10px;
+}
+
+.info-item h4 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.info-item p {
+  font-size: 15px;
+  color: #6c7a89;
+}
+
+.divider {
+  width: 1px;
+  background: rgba(255, 255, 255, 0.3);
+  height: 80px;
+}
+
+.about{
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.subtext{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+    font-size: 35px;
+    color: #333;
+}
+
+.subtext2{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+    font-size: 35px;
+    color: #333;
+    margin-left: 30px;
+}
+
+.marquee-images img{
+    width: 300px;
+    height: 250px;
+    border-radius: 15px;
+    margin-right: 20px;
+}
+
+/* FEATURES SECTION */
+.features-section {
+  background: #0e3b31;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 40px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.text h3 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.text p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.vertical-section{
+    background-color: white;
+    margin-top: 20px;
+}
+/* BRANCHES */
+.branches-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px 10px;
+  background-color: white;
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.branch-box {
+  flex: 1 1 20%;
+  background: #e6f9e6;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.branch-box img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+/* BUTTONS */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+  width: 100%;
+  margin-top: 20px;
+  gap: 40px;
+  align-items: center;
+}
+
+.button {
+  background: #176103;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 220px;
+  font-size: 16px;
+}
+
+
+.button:hover {
+  background-color: lightgrey;
+  color: #176103;
+}
+
+.types-of-physio{
+    background-color: #e6f9e6;
+}
+
+/* TABLE */
+.table {
+  border-collapse: collapse;
+  width: 90%;
+  margin: 20px auto;
+  font-family:'Times New Roman', Times, serif;
+  font-size: 20px;
+  text-align: center;
+  background-color: #fdf3ef;
+  color: #1f2933;
+  border: 1px solid #9ecfa6;
+}
+
+.table th,
+.table td {
+  border: 1.5px solid black;
+  padding: 8px;
+}
+
+.table th { 
+    background-color: #14532d;
+    color: #c7efd1; 
+}
+
+.table tr:hover {
+  background-color: #dedede;
+}
+
+.table td ul {
+  margin: 0;
+  padding-left: 20px;
+  text-align: left;
+  font-size: 18PX;
+}
+
+.button-new {
+  background-color: #ffbf00;
+  color: #333;
+  padding: 10px 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  border: none;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.button-new:hover{
+  background-color: antiquewhite;
+}
+
+.IFRAME{
+  width: 220px;
+  height: 190px;
+}
+
+/*Blogs*/
+.vertical-section2{
+    background-color: white;
+    margin-top: 20px;
+}
+
+/* BRANCHES */
+.blog-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 10px;
+  background-color: white;
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.blog-box {
+  flex: 1 1 20%;
+  background: #fefffe;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.blog-box img {
+  width: 175px;
+  height: 175px;
+  border-radius: 15px;
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+.blog-images img:hover{
+    opacity: 0.7;
+}
+
+.blog-text{
+  font-size: 16px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  padding-left: 20px;
+}
+    .links-section{ 
+      background-color: #e6f9e6; 
+      padding: 50px 80px; 
+    } 
+                                          
+    .links-container{ 
+      display: flex; 
+      justify-content: space-between; 
+      flex-wrap: wrap;
+      gap: 50px;
+    } 
+
+    .links-column{
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .links-column h3{
+      background-color: #0e7101;
+      color: white;
+      padding: 8px 0;
+      text-align: center;
+      font-size: 1.2em;
+      border-radius: 3px;
+    }
+     .links-column ul{
+      list-style: none;
+      padding: 0;
+      margin-top: 15px;
+    }
+
+    .links-column li{
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+    }
+          
+    .links-column li::before{
+      content: "●";
+      color: #3f3b3d;
+      font-size: 0.9em;
+      margin-right: 10px;
+    }
+
+    .links-column a{
+      color: #3f3b3d; 
+          text-decoration: none;
+     font-weight: 500; 
+    } 
+
+    .links-column a:hover{ 
+     text-decoration: underline;
+    }
+
+/* FOOTER */
+.footer-nav {
+  background: #026112;
+  text-align: center;
+  padding: 15px;
+}
+
+.footer-nav a { 
+    color: white; 
+    margin: 0 20px; 
+}
+
+.footer-info {
+  background: #0a3d02;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* MEDIA QUERIES */
+/* =========================
+   MOBILE FIRST (DEFAULT)
+   ========================= */
+
+/* Mobile defaults are already applied above */
+
+/* =========================
+   TABLET (≥ 600px)
+   ========================= */
+@media (min-width: 600px) {
+
+  nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .overlay {
+    font-size: 2.2rem;
+    min-height: 70vh;
+  }
+
+  .title{
+    font-size: 20px;
+  }
+  .button-group {
+    flex-direction: row;
+    gap: 30px;
+  }
+
+  .branch-box,
+  .blog-box {
+    flex: 1 1 45%;
+  }
+
+  .table {
+    font-size: 16px;
+  }
+
+  .IFRAME {
+    max-width: 360px;
+  }
+
+  .ai {
+    font-size: 2.8rem;
+  }
+
+  .subtext,
+  .subtext2 {
+    font-size: 2rem;
+  }
+}
+
+/* =========================
+   LAPTOP (≥ 900px)
+   ========================= */
+@media (min-width: 900px) {
+
+  .features-section,
+  .info-bar {
+    flex-direction: row;
+    text-align: left;
+  }
+
+  .branch-box,
+  .blog-box {
+    flex: 1 1 30%;
+  }
+
+  .divider {
+    display: block;
+  }
+
+  .overlay {
+    font-size: 2.8rem;
+  }
+
+  .table {
+    font-size: 18px;
+  }
+}
+
+/* =========================
+   DESKTOP (≥ 1200px)
+   ========================= */
+@media (min-width: 1200px) {
+
+  .branch-box,
+  .blog-box {
+    flex: 1 1 20%;
+  }
+
+  .overlay {
+    font-size: 3.2rem;
+    min-height: 80vh;
+  }
+
+  .ai {
+    font-size: 3.8rem;
+  }
+
+  .subtext,
+  .subtext2 {
+    font-size: 2.4rem;
+  }
+
+  .button {
+    max-width: 240px;
+  }
+}
+
+@media (min-width: 768px) {
+  .overlay h1 {
+    font-size: 42px;
+  }
+
+  .button-group {
+    flex-direction: row;
+  }
+}
+
+/* =========================
+   DESKTOP ALIGNMENT FIXES
+   ========================= */
+@media (min-width: 992px) {
+
+  /* HEADER */
+  .header-container {
+    justify-content: center;
+    padding-left: 0;
+    align-items: center; /* ensures logo and text are vertically centered */
+  }
+
+  header img {
+    width: 90px;
+    margin-right: 15px; /* spacing between logo and text */
+  }
+
+  .header-text {
+    font-size: 48px;
+  }
+
+  /* HERO SECTION */
+  .overlay {
+    align-items: center;
+    padding-left: 80px;
+    text-align: left;
+  }
+
+  .overlay h1 {
+    font-size: 75px;
+    max-width: 800px;
+    margin-bottom: 30px;
+  }
+
+  /* BUTTON ALIGNMENT */
+  .button-group {
+    justify-content: center;
+    margin-top: 30px;
+    flex-direction: row; /* ensures buttons stay side by side */
+    gap: 125px; /* space between the two buttons */
+  }
+}
+
+
+a:focus, button:focus {
+  outline: 3px solid #ffbf00;
+}
+</style>
+
+
+</head>
+<body>
+
+    <!-- Top Bar with Contact Info -->
+    <div class="top-bar">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i><a href="https://www.justdial.com/..."> Call Us </a> &nbsp;&nbsp;|&nbsp;&nbsp;
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="https://api.whatsapp.com/send?..."> WhatsApp </a> &nbsp;&nbsp;|&nbsp;&nbsp;
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i><a href="https://www.instagram.com/..."> Instagram </a> &nbsp;&nbsp;|&nbsp;&nbsp;
+        <i class="fa-brands fa-facebook" aria-hidden="true"></i><a href="https://www.facebook.com/..."> Facebook </a> &nbsp;&nbsp;|&nbsp;&nbsp;
+        <i class="fa-brands fa-linkedin" aria-hidden="true"></i><a href="https://www.linkedin.com/..."> Linkedin </a>
+    </div>
+    <div class="horizontal_line"></div>
+
+    <!-- Header Section -->
+    <header role="banner">
+        <div class="header-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ73ZbSCdGd6NMrfLSYpnO0-hilAPfom-b9VA&s">
+            <div class="header-text">
+                <h1>PhysioCare Plus</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav role="navigation">
+        <a href="https://cbphysiotherapy.in/">Home</a>
+        <a href="https://cbphysiotherapy.in/about">About Us</a>
+        <a href="https://cbphysiotherapy.in/faq">FAQs</a>
+        <a href="https://cbphysiotherapy.in/jobs">Work with us</a>
+        <a href="https://world.physio/membership">Membership</a>
+        <a href="https://www.physio-pedia.com/Physiopedia:AI_Training_Model_Licensing_Policy_An_Open_Letter">AI Licensing</a>
+        <a href="https://gcoen.ac.in/?page=NTE=">Our Clinic</a>
+        <a href="https://members.physio-pedia.com/plus-news/">News</a>
+        <a href="https://www.physio-pedia.com/Contribute">Contribute</a>
+    </nav>
+
+    <!-- Overlay Section -->
+    <div class="overlay">
+        <h1 class="title">
+            Advanced Rehab with <br>AI Precision
+        </h1>
+        <div class="button-group">
+            <a href="feedbackform10.html" class="button">
+                Book Appointment <span class="icon"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+            <a href="https://cbphysiotherapy.in/request-callback" class="button">
+                Home Visit <span class="icon"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="feature-box">
+            <div class="icon"><i class="fa-solid fa-hospital" aria-hidden="true"></i></div>
+            <div class="text">
+                <h3>Advanced Clinics</h3>
+                <p>Modern Infrastructure, Latest Technology & Top Physiotherapy Experts</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="feature-box">
+            <div class="icon"><i class="fa-solid fa-house-medical" aria-hidden="true"></i></div>
+            <div class="text">
+                <h3>Professional Home Care</h3>
+                <p>Physiotherapy at home with expert oversight & strong quality checks</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="feature-box">
+            <div class="icon"><i class="fa-solid fa-laptop-medical" aria-hidden="true"></i></div>
+            <div class="text">
+                <h3>Tele / Remote Rehab</h3>
+                <p>Personalized physio exercises at home with continuous guidance & mentoring</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlight / Notices -->
+    <div class="highlight" aria-live="polite" aria-atomic="true">
+        <marquee direction="left">
+            <b>Notices: Clinic will remain closed on 21st December &nbsp;|&nbsp; Workshop on Healthy body on 28th December</b>
+        </marquee>
+    </div>
+
+    <!-- Info Bar -->
+    <section class="info-bar">
+        <div class="info-item">
+            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+                <h4>Call Us</h4>
+                <p>8485890997</p>
+            </div>
+        </div>
+        <div class="divider"></div>
+        <div class="info-item">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+                <h4>Contact Us</h4>
+                <p>info@physiocare.com</p>
+            </div>
+        </div>
+        <div class="divider"></div>
+        <div class="info-item">
+            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+                <h4>Address</h4>
+                <p><a href="https://maps.app.goo.gl/jAyXoqCqNeX6SFbGA">Get Direction</a></p>
+            </div>
+        </div>
+        <div class="divider"></div>
+        <div class="info-item"  aria-live="polite">
+            <div class="icon"><i class="fa-solid fa-star"></i></div>
+            <div>
+                <h4>Google Rating</h4>
+                <p>4.5</p>
+            </div>
+        </div>
+        <div class="divider"></div>
+        <div class="info-item">
+            <div class="icon"><i class="fa-solid fa-comment"></i></div>
+            <div>
+                <h4>Reviews</h4>
+                <p><a href="https://reliva.in/...">See reviews</a></p>
+            </div>
+        </div>
+    </section><BR>
+
+      <main role="main">
+
+    <!-- About Section -->
+    <section class="about">
+        <h2 class="subtext">About Us :</h2>
+           <p>At PhysioCare, we believe that healing begins with care, compassion, and expert guidance. Our physiotherapy center is dedicated to helping individuals of all ages move better, recover faster, and live pain-free through personalized, evidence-based treatment. With a team of highly skilled and experienced physiotherapists, we focus on understanding your unique needs and creating tailored therapy plans that support long-term wellness. Whether you are recovering from an injury, managing chronic pain, improving posture, or enhancing athletic performance, we are committed to guiding you every step of the way. Using the latest therapeutic techniques and modern equipment, we provide specialized care in areas such as orthopedic rehabilitation, sports physiotherapy, neurological rehabilitation, post-surgery recovery, and preventive physiotherapy. Our clinic is designed to offer a warm, welcoming, and supportive environment where your health and comfort come first. At PhysioCare, our mission is simple — to restore strength, improve mobility, and enhance quality of life. Your journey to better movement starts here.</p>
+        </section><br><br>
+
+    <!-- Marquee Images Section -->
+    <marquee behavior="scroll" direction="right">
+  <div class="marquee-images">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTecglw9k0PeRHuyubgcoikGNmoHtaK77tzRg&s"
+alt=" leg physiotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAImBHHKRwin7lhGW6NQ2D1ZKp_xbnlVlujQ&s"
+alt="knee injury physiotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu0QOy1XCs6CB1VCqHaJbsTLQw2BolN2jNRA&s"
+alt="Pediatric physiotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBeiYNA_TDjuKzpjEHr52rX04sL0xiU8ojOA&s"
+alt="toe injury physiotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfoYSE7C816wakckn_klLHkLgm0JtlmVyOyg&s"
+alt="diffent recovery methods">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7t9A6DziS-acjkb22MFf2SJ5QLCpaXrXmNA&s"
+alt="instuments">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf605rZlKawuLc7kIUSaNFaeqKJwADMqbB9w&s"
+alt="hand physiotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF2_QybhORroGWCU0tYJIw-vJS_Y_O5P5R6A&s"
+alt="types of physiotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_zK2xVbswTt1rA-DoL3_uQddgqrQL2w6VQ&s"
+alt="bed images">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRORV_jwtQlxtZr361DallzsaRu6pCfeADQ-w&s"
+alt="electrotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDW65XGgK570f3Z_SkaJZHHuuPnhlXLztFmg&s"
+alt="neck physiotherapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3FFS7Xv9dEslAxYCEUDmx_lLpqrqLWUg6dQ&s"
+alt="dry needling therapy">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwKTJ6DpxB5mMcCCJl267LV6RoY2UYd1L-QQ&s"
+alt="various joint pain">
+</div>
+</marquee>
+<br><br>
+
+<div class="vertical-section">
+  <section class="branches">
+    <p class="ai"><br><b>AI PRECISION RECOVERY</b></p><br>
+     <div class="branches-container">
+     <div class="branch-box">
+          <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPQLcl6pCEJtyoOR5x4nZqvpazfIpHWMD1ecYbltsHKifCIy_v">
+          <p><H2>ASSESS <BR>(ROOT-CAUSE)</H2><br><br><H4>AI + Physio Precision</H4>Our Physios uncover the root cause of your problem through advanced AI assessments – so treatments can deliver long-lasting relief & improved function</p>
+  </div>
+ 
+  <div class="branch-box">
+          <img src="https://media.licdn.com/dms/image/v2/D4E10AQFaZyUZJB9C1w/image-shrink_800/image-shrink_800/0/1731097800865?e=2147483647&v=beta&t=ozPBml1upkJ3jH91SFstwKcvCc_tNZA52Yxq1OdMJFE" 
+          alt="Personalized Recovery Map">
+          <p><H2>PLAN<BR>(SMART-GOALS)</H2><br><br><H4>Personalized Recovery Map</H4>Your recovery roadmap aligned with your health needs is structured around SMART Goals & Milestones. You’ll know exactly what progress to expect, and when</p>
+    </div>
+
+    <div class="branch-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3NL3puuy6cc9Xq0Vg_VlLSlB7r0sBHHS7xy-hy1MpKrpq7ACh" 
+            alt="Proof of Recovery">
+            <p><H2>TRACK<BR>(PROGRESS)</H2><br><br><H4>Proof of Recovery</H4>A data-driven system that measures progress at every milestone—optimizing treatment and keeping you motivated for the road ahead</p>
+    </div>
+
+    <div class="branch-box">
+            <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUmTA5xzrNubnl-kaWrm_HTt2cxoSXvhd4H3FKtYO9eyt9DjPy" 
+            alt="Care Beyond Clinic">
+            <p><H2>ADVANCE<BR>(RECOVERY)</H2><br><br><H4>Care Beyond Clinic</H4>With guided exercise programs, adherence tracking and expert follow-ups, you can maintain progress, prevent relapse and keep moving forward</p>
+    </div>
+    </div>
+    <br><br><br>
+<div class="types-of-physio">
+<h2 align="center" class="subtext2"><br>Types of Physiotherapy :</h2>
+
+<table class="table">
+  <tr>
+    <th>Type</th>
+    <th>Description</th>
+    <TH>Conditions We Treat</TH>
+    <th>Exercise Video</th>
+    <TH>Book Appointment</TH>
+  </tr>
+
+  <tr>
+    <td><b>Neurological Physiotherapy</b></td>
+    <td>Neurological Physiotherapy focuses on improving movement, balance, and coordination in people affected by disorders of the brain, spinal cord, or nerves. It helps patients recover strength and independence after conditions like stroke, Parkinson’s disease, spinal cord injury, and paralysis through targeted exercises and rehabilitation techniques.
+</td>
+    <TD>
+      <UL>
+      <LI>Stroke</LI>
+      <LI>Parkinson’s disease</LI>
+      <LI>Spinal cord injury</LI>
+      <LI>Paralysis</LI>
+      <LI>Multiple sclerosis</LI>
+      <LI>Balance and coordination problems</LI>
+    </UL>
+</TD>
+    <td>
+      <iframe CLASS="IFRAME" src="https://www.youtube.com/embed/XbI9-uSwtBg" title="Neurological Physiotherapy A" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </td>
+    <td><button class="button-new" onclick="window.location.href='feedbackform10.html'">Book Appointment</button></td>
+  </tr>
+
+  <tr>
+    <td><b>Sports Physiotherapy</b></td>
+    <td>Sports Physiotherapy helps prevent, treat, and rehabilitate injuries related to sports and physical activity.
+It focuses on reducing pain, improving strength and flexibility, and enabling athletes and active individuals to return safely to their sport and daily activities.
+</td>
+    <TD>
+      <UL>
+        <LI>Muscle strains and tears</LI>
+        <LI>Ligament injuries (ACL, meniscus)</LI>
+        <LI>Sports fractures</LI>
+        <LI>Tennis elbow</LI>
+        <LI>Shoulder injuries</LI>
+        <LI>Post-surgery sports rehabilitation</LI>
+      </UL>
+    </TD>
+    <td>
+      <iframe CLASS="IFRAME" src="https://www.youtube.com/embed/Zu1EKF_dNVk" title="Manchester City FC - Sports Physiotherapist" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </td>
+    <td><button class="button-new" onclick="window.location.href='feedbackform10.html'">Book Appointment</button></td>
+  </tr>
+
+  <tr>
+    <td><b>Pediatric Physiotherapy</b></td>
+    <td>Pediatric Physiotherapy is dedicated to improving movement, strength, and coordination in infants and children. It helps manage developmental delays, movement disorders, and physical challenges, supporting children to achieve their milestones and perform daily activities independently.
+</td>
+    <TD>
+      <UL>
+        <LI>Delayed milestones (walking, crawling)</LI>
+        <LI>Cerebral palsy</LI>
+        <LI>Flat feet</LI>
+        <LI>Postural problems</LI>
+        <LI>Muscle weakness in children</LI>
+        <LI>Developmental disorders</LI>
+      </UL>
+    </TD>
+    <td>
+      <iframe CLASS="IFRAME" src="https://www.youtube.com/embed/-K-5_IfSte0" title="Understanding the Intricacies of Paediatric Physiotherapy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </td>
+    <td><button class="button-new" onclick="window.location.href='feedbackform10.html'">Book Appointment</button></td>
+  </tr>
+
+<tr>
+    <td><b>Orthopedic Physiotherapy</b></td>
+    <td>Orthopaedic Physiotherapy focuses on the assessment and treatment of conditions affecting bones, joints, muscles, ligaments, and tendons. It helps relieve pain, restore movement, and improve strength after injuries, surgeries, and chronic musculoskeletal conditions.
+</td>
+    <TD>
+      <UL>
+        <LI>Back pain and neck pain</LI>
+        <LI>Knee pain and arthritis</LI>
+        <LI>Frozen shoulder</LI>
+        <LI>Slip disc</LI>
+        <LI>Fracture rehabilitation</LI>
+        <LI>Post-joint replacement recovery</LI>
+      </UL>
+    </TD>
+    <td>
+     <iframe CLASS="IFRAME" src="https://www.youtube.com/embed/wH00UywSfgg" title="Orthopaedic Physiotherapy B" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   
+     </td>
+    <td><button class="button-new" onclick="window.location.href='feedbackform10.html'">Book Appointment</button></td>
+  </tr>
+
+
+<tr>
+    <td><b>Cardiorespiratory Physiotherapy</b></td>
+    <td>Cardiorespiratory Physiotherapy helps improve heart and lung function through specialized breathing exercises and physical rehabilitation. It supports patients with respiratory and cardiac conditions by enhancing endurance, reducing breathlessness, and improving overall quality of life.
+</td>
+    <TD>
+      <UL>
+        <LI>Reduced lung capacity</LI>
+        <LI>Asthma and bronchitis</LI>
+        <LI>Chest infections</LI>
+        <LI>COPD</LI>
+        <LI>Heart surgery recovery</LI>
+        <LI>Post-COVID breathing issues</LI>
+      </UL>
+    </TD>
+    <td>
+    <iframe CLASS="IFRAME" src="https://www.youtube.com/embed/L0Apm1V-Rzc" title="What is cardio-respiratory physiotherapy?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </td> 
+    <td><button class="button-new" onclick="window.location.href='feedbackform10.html'">Book Appointment</button></td>
+   </tr>
+</table><br></div>
+<br>
+    <div class="vertical-section2">
+  <section class="blogs">
+    <p class="ai">LATEST BLOGS</p>
+<p class="blog-text">Latest Happenings and Hot Topics in the field of Physiotherapy along with updates. <br><u><i>Click on the images below to know more about it. </i></u></p><br>
+     <div class="blog-container">
+     <div class="blog-box">
+          <a href="https://cbphysiotherapy.in/blog/best-back-pain-treatment-in-delhi-how-cb-physiotherapy-provides-lasting-relief"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRBs7KzJ_ZiS_xnFP3MTItcAGdppKYbF2_aQ&s"
+  alt="Low Back Pain"></a>
+          <h3>Low Back Pain</h3>
+  </div>
+ 
+  <div class="blog-box">
+          <a href="https://cbphysiotherapy.in/blog/the-impact-of-poor-posture-on-musculoskeletal-health-how-to-prevent-manage-and-benefit-from-physiotherapy"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtZDoCtM5bTwm82WfSMmI9alKW3EUQwoBZzQ&s"
+  alt="Posture Correction"></a>
+          <h3>Posture Correction</h3>
+    </div>
+
+    <div class="blog-box">
+           <a href="https://cbphysiotherapy.in/blog/world-stroke-day-managing-post-stroke-rehab-by-physiotherapy"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSqUkKv-oK5GUjBo56cSCbb5WU6cdJdZPxyw&s"
+  alt="Stroke management"></a>
+            <h3>Stroke Management</h3>
+    </div>
+
+    <div class="blog-box">
+              <a href="https://cbphysiotherapy.in/blog/parkinson-s-disease-how-to-manage-it-by-physiotherapy"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2-Eq6Em0sBpJYbBOBI82R-qvhwV5OJWFQ7A&s"
+  alt="Prkinson's rehabilitation"></a>
+            <h3>Parkinson's Rehab</h3>
+    </div>
+
+    <div class="blog-box">
+            <a href="https://cbphysiotherapy.in/blog/rehabilitating-your-acl-a-physiotherapy-guide-for-various-degrees-of-acl-injury"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTfqpNYH0bPx_dX7--nrdVR9ObJdtazgUhcw&s"
+  alt="ACL Injuries"></a>
+            <h3>ACL Injuries</h3>
+    </div>
+
+    <div class="blog-box">
+            <a href="https://cbphysiotherapy.in/blog/cardiac-rehabilitation-best-exercises-after-heart-surgery"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnLjkOeI7fZtSSvTHv7JVHc0lPv4XI7ugHDg&s"
+    alt="Cardiac rehabilitation"></a>
+            <h3>Cardiac Rehab</h3>
+    </div>
+    </div><br><br>
+        
+      </main>
+
+<section class="links-section">
+  <div class="links-container">
+
+ <div class="links-column">
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="https://www.maxathome.in/">Home</a></li>
+        <li><a href="#">Health Packages</a></li>
+        <li><a href="https://www.maxathome.in/blogs">Blogs</a></li>
+        <li><a href="#">Our clinic</a></li>
+        <li><a href="https://fabmoms.in/">Pregnancy Health Desk</a></li>
+      </ul>
+    </div>
+
+    <div class="links-column">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="https://reliva.in/physio-knowledge-center/">Knowledge Center</a></li>
+        <li><a href="https://maps.app.goo.gl/D7dxrDXsgTUmFfFk9">Trauma hospital Nagpur</a></li>
+        <li><a href="#">What is the day care treatment list?</a></li>
+        <li><a href="https://maps.app.goo.gl/6QHAYcJ9RyiPArSRA">Best Urologist in my area</a></li>
+        <li><a href="https://www.maxathome.in/service/critical-care-at-home/nagpur">View more</a></li>
+      </ul>
+    </div>
+
+    <div class="links-column">
+      <h3>About Us</h3>
+      <ul>
+        <li><a href="https://physiocare.in/about/">About PhysioCare</a></li>
+        <li><a href="#">Our Infrastructure</a></li>
+        <li><a href="https://www.maxathome.in/doctors">Our Doctors</a></li>
+        <li><a href="#">Our Insipiration</a></li>
+        <li><a href="https://www.portea.com/careers/">Careers</a></li>
+      </ul>
+    </div>
+
+    <div class="links-column">
+      <h3>Best in Nagpur</h3>
+      <ul>
+        <li><a href="https://maps.app.goo.gl/tBP97HpKZorfwd3u6">Best Brain Hospital</a></li>
+        <li><a href="https://maps.app.goo.gl/d29wD7zoBuzfXM7V9">Best Orthopaedic Surgery Hospital</a></li>
+        <li><a href="https://maps.app.goo.gl/PNMScdjKhbg9TvSM8">Best Gynecologists</a></li>
+        <li><a href="https://maps.app.goo.gl/NDLHVBX2cNMQUQp1A">Best Pediatrician</a></li>
+        <li><a href="https://maps.app.goo.gl/S4YCfkxB4ESEHRE26">Best Multispeciality Hospital</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<nav class="footer-nav">
+  <a href="#">Feedback</a>
+  <a href="https://www.physio-pedia.com/Physiopedia:Privacy_Policy">Website Policies</a>
+  <a href="https://www.physio-pedia.com/Physiopedia:Terms_of_Service">Terms and Conditions</a>
+  <a href="https://www.physio-pedia.com/Physiopedia_Help_Centre">Help</a>
+  <a href="https://www.physio-pedia.com/Disclaimer">Disclaimer</a>
+  <a href="#">Contact</a>
+</nav>
+
+<footer class="footer-info" role="contentinfo">
+  <p>Address: Hingna Rd, Wanadongri, Wanadongri ct, Nagpur - 441110</p>
+  <p>Phone: 8485890997</p>
+</footer>
+
+</body>
+</html>

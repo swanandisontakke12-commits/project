@@ -1,0 +1,260 @@
+<!--To create a webpage using mobile first approach-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GCOEN</title>
+  <style>
+
+     * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: lightyellow;
+      color: #333;
+    }
+
+    header {
+      background-color: rgb(189, 137, 6);
+      color: black;
+      padding: 15px 50px;
+    }
+
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    header img {
+      width: 90px;
+      height: 90px;
+      border-radius: 8px;
+      position: absolute;
+      left: 20px;
+    }
+
+    .header-text {
+      text-align: center;
+    }
+
+    nav {
+      background-color: rgb(247, 188, 39);
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 80px;
+    }
+
+    .about, .branches {
+      background-color: white;
+      margin: 20px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    span {
+      background-color: burlywood;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .branch-box {
+      margin-bottom: 25px;
+      padding: 15px;
+      background: #fdfdfd;
+      border-radius: 6px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      width: 260px;
+    }
+
+    .branch-box img {
+      width: 100%;
+      height: 150px;
+      border-radius: 5px;
+      margin: 10px 0;
+    }
+    
+.branches-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.branch-box {
+  height: 350px;
+  width: 260px;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.branch-box h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+    button {
+      background-color: rgb(247, 247, 175);
+      color: black;
+      border: none;
+      height: 30px;
+      width: 200px;
+      border-radius: 3px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: lightgrey;
+    }
+
+     @media (max-width: 768px) {
+
+      header img {
+        width: 60px;
+        height: 60px;
+      }
+
+      .header-text h1 {
+        font-size: 18px;
+      }
+
+      .header-text p {
+        font-size: 14px;
+      }
+
+      nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+      }
+
+      nav a {
+        font-size: 18px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .branches-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .branch-box {
+        width: 90%;
+      }
+    }
+    
+  </style>
+</head>
+
+<body>
+  <header>
+  <div class="header-container">
+    <img src="https://media.licdn.com/dms/image/v2/C510BAQE7ypo_hqddKg/company-logo_200_200/company-logo_200_200/0/1630577195237/government_college_of_engineering_nagpur_logo?e=2147483647&v=beta&t=HIMosgMzDtEb3A1gmtT3ucGA9CFON9OsxngbmzAPxvE" alt="GCOEN Logo">
+    <div class="header-text">
+      <h1>Government College of Engineering, Nagpur</h1>
+      <p>NAAC Accredited Institute | Grade : B++ | CGPA : 2.93</p>
+    </div>
+  </div>
+</header>
+
+  <nav>
+    <a href="#"><b>Home</b></a>
+    <a href="#"><b>About</b></a>
+    <a href="#"><b>Branches</b></a>
+    <a href="#"><b>Admissions</b></a>
+    <a href="#"><b>Student Corner</b></a>
+    <a href="#"><b>Academics</b></a>
+    <a href="#"><b>NIRF</b></a>
+    <a href="#"><b>NAAC</b></a>
+    <a href="#"><b>Contact</b></a>
+ </nav>
+
+ <IMG SRC="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgv_VnWLGcUJSci9eoM5WB9vD5fcYBOxfZjQ&s"
+ width="213" height="150">
+ <IMG SRC="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvlljwyQwRVFTNg8JLgyJDwHLnWLjEa01bYg&s"
+width="213" height="150"> 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3diZcLhlurDgQwtfD7aQg35j8q4C2dar0OA&s" 
+width="213" height="150">
+<img src="https://i.postimg.cc/zvzVF3WM/Whats-App-Image-2024-03-05-at-23-02-34-1.webp"
+width="213" height="150">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUOng1H7_vnUja9rEu6Vj8n5SeeQgI7Credg&s"
+width="213" height="150">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRELZ76y-yWipiQvcyhyhR-fQO3ZdSP9KK1Uw&s"
+width="213" height="150">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIrGUYldZCpznV0umUGjS73oZW6mTMILZVRQ&s"
+width="213" height="150">
+
+<section class="about">
+    <h2>About Us</h2>
+    Welcome to Government College of Engineering, Nagpur<p>This Institute, commonly referred as GCOEN, was started functioning in 2016 with 5 UG & 1 PG Engineering Programmes under the administrative control of Higher and Technical Education, Govt. of Maharashtra. The Institute is affiliated to RTM Nagpur University Nagpur. Within a short span of time, GCOEN has established its own identity not only in the Vidarbha region but also in the Maharashtra State. The students of high caliber are the backbones of the Institute.</p>
+  </section>
+<div class="vertical-section">
+  <section class="branches">
+    <h2><span>OUR BRANCHES</span></h2>
+     <div class="branches-container">
+     <div class="branch-box">
+    <p><b>Computer Science and Engineering</b></p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3bti891Mw-3c78i_crSBjTyXcPVHHlrgICQ&s" width="200" height="150">
+    <br><button><b><a href="https://en.wikipedia.org/wiki/Computer_science_and_engineering">Know More</a></b></button>
+  </div>
+  <div class="branch-box">
+      <p><b>Electronics and Telecommunication Engineering</b></p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1bjG4LyO3jKjxYYrhxvr512fotI5NKsHw4Q&s" width="200" height="150">
+      <br><button><b><a href="https://en.wikipedia.org/wiki/Telecommunications_engineering">Know More</a></b></button>
+    </div>
+    <div class="branch-box">
+      <p><b>Electrical Engineering</b></p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpSF5dO0M1akZPuLw1zbcJH68eI9YJ4i2ehA&s" width="200" height="150">
+      <br><button><b><a href="https://en.wikipedia.org/wiki/Electrical_engineering">Know More</a></b></button>
+    </div>
+    <div class="branch-box">
+      <p><b>Mechanical Engineering</b></p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5G0-Lut8mM4Enk-NAMt2re7CeHxJJxoUBhA&s" width="200" height="150">
+      <br><button><b><a href="https://en.wikipedia.org/wiki/Mechanical_engineering">Know More</a></b></button>
+    </div>
+    <div class="branch-box">
+      <p><b>Civil Engineering</b></p>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz6HuJktEKd9x7_TFqND9oRiypis0olE7pgA&s" width="200" height="150">
+      <br><button><b><a href="https://en.wikipedia.org/wiki/Civil_engineering">Know More</a></b></button>
+    </div>
+
+</body>
+</html>
+
+
+
+
